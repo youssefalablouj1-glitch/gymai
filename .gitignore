@@ -1,0 +1,9 @@
+node_modules
+.next
+.data
+.env
+.env*.local
+*.log
+.DS_Store
+tools/anatomy/anatomy.json
+tools/anatomy/__pycache__
